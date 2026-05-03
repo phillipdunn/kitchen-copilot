@@ -1,5 +1,5 @@
 {
-  "name": "copilot-runtime-proxy",
+  "name": "kitchen-copilot-runtime",
   "private": true,
   "version": "0.1.0",
   "type": "module",

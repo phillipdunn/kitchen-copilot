@@ -1,8 +1,8 @@
-# Recipe Companion Challenge
+# Kitchen Copilot
 
-Build a cooking companion. A user drops in a recipe (PDF or text), your app extracts it, shows it beautifully, and lets the user chat with an agent that can scale servings, swap ingredients, and walk them through the steps.
+Tablet-first cooking companion: drop in a recipe (PDF or text), see it structured, and chat with an agent that scales servings, swaps ingredients, and walks through steps. Same stack as the original Recipe Companion challenge (FastAPI + CopilotKit); this repo is the home for ongoing work on [github.com/phillipdunn/kitchen-copilot](https://github.com/phillipdunn/kitchen-copilot).
 
-The backend is done. Your job is the frontend.
+The Python service is feature-complete for this project; most product work lands in the frontend and `runtime/` BFF.
 
 ## Target device: a tablet in the kitchen
 

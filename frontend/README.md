@@ -1,6 +1,6 @@
 # Frontend Setup
 
-This frontend is a minimal Vite + React + TypeScript scaffold for the Coding Companion UI.
+Vite + React + TypeScript UI for **Kitchen Copilot**.
 
 ## Install dependencies
 

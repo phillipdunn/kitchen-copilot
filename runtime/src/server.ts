@@ -17,7 +17,7 @@ const runtime = new CopilotRuntime({
 })
 
 app.get('/health', (_req, res) => {
-  res.status(200).json({ ok: true, service: 'recipe-copilot-bff' })
+  res.status(200).json({ ok: true, service: 'kitchen-copilot-bff' })
 })
 
 app.use(

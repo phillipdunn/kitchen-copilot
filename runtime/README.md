@@ -1,4 +1,4 @@
-# CopilotKit BFF (Node)
+# Kitchen Copilot — CopilotKit BFF (Node)
 
 Small Express layer running **CopilotRuntime** in front of the Python AG-UI service, matching the stack described in `backend/README.md`.
 

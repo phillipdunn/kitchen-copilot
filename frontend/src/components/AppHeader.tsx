@@ -50,7 +50,7 @@ function AppHeader() {
           />
         </svg>
         <div className="app-header-text">
-          <h1>Cooking Companion</h1>
+          <h1>Kitchen Copilot</h1>
           <p className="app-header-subtitle">
             Upload a recipe, then cook step-by-step with your AI assistant.
           </p>
